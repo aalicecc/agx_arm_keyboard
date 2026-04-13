@@ -1,0 +1,6 @@
+scipy
+yourdfpy
+pynput
+pygame
+numpy<=1.26.0
+setuptools<82.0.0
